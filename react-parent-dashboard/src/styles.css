@@ -1,0 +1,7 @@
+:root { font-family: Inter, system-ui, sans-serif; }
+body { margin: 0; background: #f1f5f9; color: #0f172a; }
+.layout { max-width: 1000px; margin: 0 auto; padding: 2rem; }
+.card { background: white; border-radius: 12px; padding: 1rem 1.2rem; box-shadow: 0 8px 30px rgba(2,6,23,.08); margin-bottom: 1rem; }
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+h1,h2,h3 { margin-top: .2rem; }
+ul { padding-left: 1rem; }

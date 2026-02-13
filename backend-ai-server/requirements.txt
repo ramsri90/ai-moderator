@@ -1,0 +1,5 @@
+flask==3.0.3
+scikit-learn==1.5.1
+transformers==4.44.2
+openai-whisper==20240930
+nudenet==3.4.2
